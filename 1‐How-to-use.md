@@ -11,3 +11,6 @@ For example,
 - hurtbox_create(sBig_Square) will create an Hit Box that follows the calling instance and its angle/scales with the sBig_Square mask.
 
 You need to manually  detroy your Hit Boxes. The best approach is to set destroy_on_end or a destroy_timer, but this might not be convenient for projectiles.
+
+[Hit-Boxes  functions](https://github.com/MichelVGameMaker/HitBoxes_gml/wiki/Hit-Boxes)  
+[Hurt Boxes functions](https://github.com/MichelVGameMaker/HitBoxes_gml/wiki/Hurt-Boxes)
